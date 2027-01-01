@@ -168,7 +168,8 @@ Download the desktop application for Windows, macOS, or Linux from [GitHub Relea
 
 - Click on `GENERATE` button to generate the scrum preview (if not auto-generated).
 - Edit it in the window.
-- Copy the rich HTML using the `COPY` button.
+- Use **Copy** to paste a report with readable text, clickable links and status badges into a white email composer.
+- To copy a selection in a different theme, open **Settings → Extension settings → Theme** and choose **Light** or **Dark**. **System** follows your browser or operating system by default.
 
 ## Contributing
 
